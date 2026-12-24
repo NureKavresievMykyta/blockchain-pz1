@@ -1,0 +1,6 @@
+__pycache__/
+*.json
+*.tmp
+.venv/
+*.key
+*.log

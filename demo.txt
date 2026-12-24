@@ -1,0 +1,18 @@
+Ready 18711
+Ready 18712
+Ready 18713
+Ready 18713
+Before sync 18711 {'height': 12, 'pending': 0, 'tip': '0401fef599ab1a4355fbcddceb5472b6b8b96438b1be97de22fac7ec032586c4', 'valid': True, 'work': 2592}
+Before sync 18712 {'height': 11, 'pending': 0, 'tip': '0006f0404ae22509d451d6d8b0a724f093ba7499d69e050210b7e4865ff2dc1f', 'valid': True, 'work': 6656}
+Before sync 18713 {'height': 12, 'pending': 0, 'tip': '0401fef599ab1a4355fbcddceb5472b6b8b96438b1be97de22fac7ec032586c4', 'valid': True, 'work': 2592}
+After sync: orphaned transfer returned
+18711 {'height': 11, 'pending': 1, 'tip': '0006f0404ae22509d451d6d8b0a724f093ba7499d69e050210b7e4865ff2dc1f', 'valid': True, 'work': 6656}
+18712 {'height': 11, 'pending': 1, 'tip': '0006f0404ae22509d451d6d8b0a724f093ba7499d69e050210b7e4865ff2dc1f', 'valid': True, 'work': 6656}
+18713 {'height': 11, 'pending': 1, 'tip': '0006f0404ae22509d451d6d8b0a724f093ba7499d69e050210b7e4865ff2dc1f', 'valid': True, 'work': 6656}
+18711 {'height': 12, 'pending': 1, 'tip': '00012da8a458e8f6255a7b8bf9fdccffd80fa0a580667bbeefa871deb003be6e', 'valid': True, 'work': 10752}
+18712 {'height': 12, 'pending': 1, 'tip': '00012da8a458e8f6255a7b8bf9fdccffd80fa0a580667bbeefa871deb003be6e', 'valid': True, 'work': 10752}
+18713 {'height': 12, 'pending': 1, 'tip': '00012da8a458e8f6255a7b8bf9fdccffd80fa0a580667bbeefa871deb003be6e', 'valid': True, 'work': 10752}
+18711 {'height': 13, 'pending': 0, 'tip': '000117058d32c65ff1dbab32e26a258b7ba002563b85846b063a29570ca0f5b0', 'valid': True, 'work': 14848}
+18712 {'height': 13, 'pending': 0, 'tip': '000117058d32c65ff1dbab32e26a258b7ba002563b85846b063a29570ca0f5b0', 'valid': True, 'work': 14848}
+18713 {'height': 13, 'pending': 0, 'tip': '000117058d32c65ff1dbab32e26a258b7ba002563b85846b063a29570ca0f5b0', 'valid': True, 'work': 14848}
+Restart OK. Bob balance = 15
